@@ -1,12 +1,8 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
- */
 package ec.edu.espe.contactbook.view;
 
 /**
  *
- * @author Verónica Ruiz, Code Crafters, @ESPE
+ * @author Erick Revelo, Code Crafters, @ESPE
  */
 public class FrmContacts extends javax.swing.JFrame {
     

@@ -4,7 +4,7 @@ import java.util.Date;
 
 /**
  *
- * @author Verónica Ruiz, Code Crafters, @ESPE
+ * @author Erick Revelo, Code Crafters, @ESPE
  */
 public class Contact {
     private int id;
