@@ -1,0 +1,10 @@
+id,name,brand,price,quantity,expiration_date,expired
+1,Gel Limpiador Facial,Cetaphil,14.5,20,2028-03-31,false
+2,Serum Acido Hialuronico,The Ordinary,22.0,15,2027-11-30,false
+3,Crema Hidratante,Nivea,9.75,25,2028-01-31,false
+4,Protector Solar SPF 50,La Roche-Posay,28.9,12,2027-09-30,false
+5,Mascarilla de Arcilla,Garnier,7.5,18,2028-05-31,false
+6,Tonico Facial,Neutrogena,11.25,16,2027-12-31,false
+7,Aceite Corporal Reafirmante,Weleda,19.9,10,2028-02-29,false
+8,Shampoo Fortalecedor,Kerastase,24.0,14,2028-04-30,false
+9,Crema facial,Nivea,30.0,100,2036-12-13,false
